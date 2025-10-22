@@ -1,0 +1,134 @@
+/* ===============================
+   🎓 Education Section Styling
+   =============================== */
+
+.education-heading {
+  font-size: 64px; /* Heading size */
+  font-weight: 400;
+}
+
+.education-section {
+  display: flex;
+  flex-direction: column;
+  width: 95%;
+  padding: 40px 10px;
+  margin: 0 auto;
+  margin-top: 3rem;
+}
+
+.education-section > * {
+  flex: 1;
+  margin-bottom: 40px;
+}
+
+.education-card-container {
+  display: flex;
+  flex-direction: column;
+  padding-top: 30px;
+}
+
+/* ===============================
+   🟢 Education Card Styling
+   =============================== */
+
+.education-card {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 30px;
+  font-size: 20px;
+  gap: 20px;
+  background: none; /* Clean layout */
+  border: none;
+  box-shadow: none;
+  border-radius: 12px; /* Rounded edges for smoother glow */
+  transition: all 0.3s ease-in-out; /* Smooth animation */
+}
+
+/* ✨ Hover Glow Effect */
+.education-card:hover {
+  background: rgba(255, 255, 255, 0.05); /* subtle light overlay */
+  // box-shadow: 0 0 25px rgba(0, 255, 255, 0.6); /* glowing cyan aura */
+  transform: translateY(-5px) scale(1.02);
+  cursor: pointer;
+}
+
+/* 🔵 Click (Active) Glow */
+.education-card:active {
+  // box-shadow: 0 0 35px rgba(0, 255, 255, 0.8);
+  transform: scale(0.98);
+}
+
+/* 🖼️ Logo/Image inside card */
+.education-card img {
+  width: 100px;
+  height: 80px;
+  object-fit: contain;
+  border-radius: 10px;
+  background: none;
+  box-shadow: none;
+  transition: all 0.3s ease-in-out;
+}
+
+/* 🪩 Image glow on hover */
+.education-card:hover img {
+
+}
+
+/* ===============================
+   🌙 Dark Mode Enhancements
+   =============================== */
+.dark-mode .education-card:hover {
+  background: rgba(48, 49, 77, 0.05);
+  // box-shadow: 0 0 25px rgba(60, 65, 109, 0.7);
+}
+
+/* ===============================
+   📱 Responsive Design
+   =============================== */
+
+@media (max-width: 1380px) {
+  .education-card-container {
+    padding-top: 10px;
+  }
+  .education-heading {
+    font-size: 48px;
+  }
+  .education-text-subtitle {
+    font-size: 20px;
+    text-align: center;
+  }
+  .education-card {
+    flex-direction: column;
+    padding: 25px;
+    font-size: 18px;
+    text-align: center;
+  }
+  .education-card img {
+    width: 70px;
+    height: 70px;
+    margin-bottom: 15px;
+  }
+}
+
+@media (max-width: 768px) {
+  .education-card-container {
+    padding-top: 10px;
+  }
+  .education-heading {
+    font-size: 36px;
+    text-align: center;
+  }
+  .education-text-subtitle {
+    font-size: 16px;
+  }
+  .education-card {
+    padding: 20px;
+    font-size: 16px;
+  }
+  .education-card img {
+    width: 60px;
+    height: 60px;
+    margin-bottom: 10px;
+  }
+}

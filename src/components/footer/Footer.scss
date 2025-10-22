@@ -1,0 +1,27 @@
+@import "../../_globalColor";
+
+.footer-div {
+  text-align: center;
+  margin-top: 2rem;
+  padding-bottom: 1rem;
+}
+
+.footer-text {
+  font-size: 14px;
+  color: $subTitle !important;
+  margin: 4px 0;
+}
+
+.dark-mode.footer-text {
+  color: $textColorDark !important;
+}
+
+/* Heart icon at the end */
+.footer-logo-inline {
+  width: 18px;
+  height: 18px;
+  vertical-align: middle;
+  margin-left: 6px; // ensures clean spacing after "Shaik"
+  opacity: 0.9;
+  margin-top: -5px;
+}
